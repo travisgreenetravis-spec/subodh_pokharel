@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Subodh Pokharel | Senior Sexual Health Specialist</title>
+<meta name="description" content="Dr. Subodh Pokharel, Senior Sexual Health Specialist in Nepal. Book confidential consultations, explore published health guidance, and get answers to common questions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0E2A3F;
+    --navy-soft:#173B54;
+    --teal:#2D7D78;
+    --gold:#C9A45C;
+    --bg:#FBF9F5;
+    --bg-card:#FFFFFF;
+    --ink:#0E2A3F;
+    --gray-600:#5B6B74;
+    --gray-300:#D8DEE0;
+    --line:rgba(14,42,63,0.10);
+    --radius:14px;
+    --shadow:0 12px 32px -16px rgba(14,42,63,0.18);
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    letter-spacing:-0.01em;
+    margin:0;
+  }
+  .eyebrow{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:0.72rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--teal);
+    font-weight:500;
+  }
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  button{font-family:inherit;cursor:pointer;}
+  :focus-visible{outline:2px solid var(--teal); outline-offset:3px;}
+
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px;}
+
+  /* ---------- Pulse signature line ---------- */
+  .pulse-divider{
+    width:100%;
+    height:34px;
+    overflow:hidden;
+    opacity:0.55;
+  }
+  .pulse-divider svg{width:200%;height:100%;animation:pulse-scroll 14s linear infinite;}
+  @keyframes pulse-scroll{
+    from{transform:translateX(0);}
+    to{transform:translateX(-50%);}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .pulse-divider svg{animation:none;}
+  }
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(251,249,245,0.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-row{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:18px 24px;
+  }
+  .brand{
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    font-size:1.15rem;
+    color:var(--navy);
+    display:flex;align-items:center;gap:10px;
+  }
+  .brand .mark{
+    width:34px;height:34px;border-radius:50%;
+    background:linear-gradient(135deg,var(--teal),var(--navy));
+    display:flex;align-items:center;justify-content:center;
+    color:#fff;font-size:0.85rem;font-family:'IBM Plex Mono',monospace;
+  }
+  nav.primary{display:flex;align-items:center;gap:28px;}
+  nav.primary a{
+    font-size:0.92rem;font-weight:500;color:var(--navy-soft);
+    position:relative;
+  }
+  nav.primary a::after{
+    content:'';position:absolute;left:0;bottom:-6px;width:0;height:1.5px;
+    background:var(--teal);transition:width .25s ease;
+  }
+  nav.primary a:hover::after{width:100%;}
+  .social-row{display:flex;gap:14px;margin-left:6px;}
+  .social-row a{
+    width:30px;height:30px;border-radius:50%;
+    border:1px solid var(--line);
+    display:flex;align-items:center;justify-content:center;
+    color:var(--navy-soft);font-size:0.78rem;
+    transition:background .2s, color .2s;
+  }
+  .social-row a:hover{background:var(--navy);color:#fff;}
+  .hamburger{
+    display:none;flex-direction:column;gap:5px;
+    background:none;border:none;padding:8px;
+  }
+  .hamburger span{width:22px;height:2px;background:var(--navy);display:block;}
+  .mobile-menu{
+    display:none;flex-direction:column;gap:0;
+    border-top:1px solid var(--line);
+    background:var(--bg);
+  }
+  .mobile-menu a{
+    padding:14px 24px;border-bottom:1px solid var(--line);
+    font-size:0.95rem;color:var(--navy-soft);
+  }
+  .mobile-menu.open{display:flex;}
+
+  @media (max-width:880px){
+    nav.primary, .social-row{display:none;}
+    .hamburger{display:flex;}
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    padding:72px 0 56px;
+    position:relative;
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.1fr 0.9fr;gap:56px;align-items:center;
+  }
+  .hero h1{
+    font-size:clamp(2.1rem,4vw,3.3rem);
+    line-height:1.12;
+    color:var(--navy);
+    margin:14px 0 18px;
+  }
+  .hero h1 em{
+    font-style:italic;color:var(--teal);
+  }
+  .hero p.lede{
+    font-size:1.05rem;color:var(--gray-600);max-width:520px;margin-bottom:30px;
+  }
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:14px 24px;border-radius:999px;
+    font-weight:600;font-size:0.92rem;
+    border:1px solid transparent;
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .btn:hover{transform:translateY(-2px);}
+  .btn-primary{background:var(--navy);color:#fff;box-shadow:var(--shadow);}
+  .btn-ghost{background:transparent;color:var(--navy);border-color:var(--navy);}
+  .btn-ghost:hover{background:var(--navy);color:#fff;}
+
+  .hero-card{
+    background:var(--bg-card);
+    border-radius:20px;
+    box-shadow:var(--shadow);
+    padding:28px;
+    border:1px solid var(--line);
+  }
+  .hero-card .portrait{
+    width:100%;aspect-ratio:4/3.1;border-radius:14px;
+    background:linear-gradient(160deg,var(--navy) 0%, var(--navy-soft) 55%, var(--teal) 100%);
+    display:flex;align-items:center;justify-content:center;
+    color:rgba(255,255,255,0.85);font-family:'IBM Plex Mono',monospace;
+    font-size:0.78rem;letter-spacing:0.06em;text-transform:uppercase;
+    position:relative;overflow:hidden;
+  }
+  .hero-card .portrait::before{
+    content:'';position:absolute;inset:0;
+    background:radial-gradient(circle at 30% 20%, rgba(201,164,92,0.35), transparent 55%);
+  }
+  .hero-card .cap{
+    margin-top:16px;display:flex;justify-content:space-between;align-items:baseline;
+  }
+  .hero-card .cap h3{font-size:1.05rem;color:var(--navy);}
+  .hero-card .cap span{font-size:0.8rem;color:var(--gray-600);}
+
+  @media (max-width:880px){
+    .hero-grid{grid-template-columns:1fr;}
+  }
+
+  /* ---------- Stats ---------- */
+  .stats{
+    padding:48px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  }
+  .stats-grid{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:24px;
+  }
+  .stat{text-align:left;border-left:2px solid var(--gold);padding-left:16px;}
+  .stat .num{font-family:'Fraunces',serif;font-size:2.1rem;color:var(--navy);font-weight:600;}
+  .stat .label{font-size:0.85rem;color:var(--gray-600);margin-top:4px;}
+  @media (max-width:880px){.stats-grid{grid-template-columns:repeat(2,1fr);row-gap:32px;}}
+
+  /* ---------- Section heading pattern ---------- */
+  .section{padding:80px 0;}
+  .section-head{max-width:600px;margin-bottom:42px;}
+  .section-head h2{font-size:clamp(1.6rem,2.6vw,2.1rem);color:var(--navy);margin-top:10px;}
+  .section-head p{color:var(--gray-600);margin-top:12px;font-size:0.98rem;}
+
+  /* ---------- Services ---------- */
+  .services-grid{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:20px;
+  }
+  .service-card{
+    background:var(--bg-card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px 22px;transition:box-shadow .2s, transform .2s;
+  }
+  .service-card:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+  .service-card .ico{
+    width:38px;height:38px;border-radius:10px;background:rgba(45,125,120,0.12);
+    display:flex;align-items:center;justify-content:center;color:var(--teal);
+    margin-bottom:16px;font-size:1.1rem;
+  }
+  .service-card h3{font-size:1.02rem;color:var(--navy);margin-bottom:8px;}
+  .service-card p{font-size:0.88rem;color:var(--gray-600);margin:0 0 14px;}
+  .service-card .link{font-size:0.82rem;font-weight:600;color:var(--teal);}
+  @media (max-width:880px){.services-grid{grid-template-columns:1fr 1fr;}}
+  @media (max-width:560px){.services-grid{grid-template-columns:1fr;}}
+
+  /* ---------- Books ---------- */
+  .books-row{display:flex;gap:22px;overflow-x:auto;padding-bottom:6px;}
+  .book{
+    flex:0 0 150px;
+  }
+  .book .cover{
+    width:150px;height:210px;border-radius:8px;
+    background:linear-gradient(150deg,var(--navy-soft),var(--navy));
+    box-shadow:var(--shadow);
+    display:flex;align-items:center;justify-content:center;text-align:center;
+    color:#fff;padding:16px;font-family:'Fraunces',serif;font-size:0.95rem;
+    border:6px solid #fff;outline:1px solid var(--line);
+  }
+  .book .title{margin-top:10px;font-size:0.85rem;font-weight:600;color:var(--navy);}
+  .book .sub{font-size:0.76rem;color:var(--gray-600);}
+  .see-all{display:inline-block;margin-top:24px;font-weight:600;color:var(--teal);font-size:0.9rem;}
+
+  /* ---------- Testimonials ---------- */
+  .testi-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;}
+  .testi-card{
+    background:var(--bg-card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px;
+  }
+  .stars{color:var(--gold);font-size:0.85rem;letter-spacing:2px;margin-bottom:10px;}
+  .testi-card p{font-size:0.95rem;color:var(--navy-soft);font-style:italic;margin:0 0 14px;}
+  .testi-card .who{font-size:0.82rem;color:var(--gray-600);font-weight:600;}
+  @media (max-width:880px){.testi-grid{grid-template-columns:1fr;}}
+
+  /* ---------- Booking ---------- */
+  .booking{
+    background:var(--navy);color:#fff;border-radius:24px;
+    padding:48px;display:grid;grid-template-columns:1fr 1fr;gap:40px;
+  }
+  .booking .eyebrow{color:var(--gold);}
+  .booking h2{color:#fff;font-size:clamp(1.5rem,2.4vw,2rem);margin-top:8px;}
+  .booking p{color:rgba(255,255,255,0.72);font-size:0.95rem;margin-top:12px;max-width:420px;}
+  .steps{display:flex;flex-direction:column;gap:10px;margin-top:22px;}
+  .step{display:flex;gap:12px;align-items:flex-start;font-size:0.88rem;color:rgba(255,255,255,0.85);}
+  .step .dot{
+    width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,0.12);
+    display:flex;align-items:center;justify-content:center;font-size:0.7rem;flex:0 0 22px;
+    font-family:'IBM Plex Mono',monospace;color:var(--gold);
+  }
+  .booking-form{
+    background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.14);
+    border-radius:16px;padding:26px;
+  }
+  .field{margin-bottom:14px;}
+  .field label{display:block;font-size:0.78rem;color:rgba(255,255,255,0.7);margin-bottom:6px;}
+  .field input, .field select{
+    width:100%;padding:11px 12px;border-radius:8px;border:1px solid rgba(255,255,255,0.18);
+    background:rgba(255,255,255,0.08);color:#fff;font-size:0.9rem;font-family:inherit;
+  }
+  .field input::placeholder{color:rgba(255,255,255,0.4);}
+  .payment-note{
+    display:flex;gap:10px;align-items:flex-start;
+    background:rgba(201,164,92,0.14);border:1px solid rgba(201,164,92,0.4);
+    border-radius:10px;padding:12px 14px;margin:16px 0 18px;font-size:0.8rem;color:#F3E6C8;
+  }
+  .booking-form .btn-primary{width:100%;justify-content:center;background:var(--gold);color:var(--navy);}
+  @media (max-width:880px){.booking{grid-template-columns:1fr;padding:32px;}}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--navy);color:rgba(255,255,255,0.75);padding:56px 0 28px;margin-top:40px;}
+  .footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:32px;margin-bottom:36px;}
+  footer h4{color:#fff;font-size:0.85rem;letter-spacing:0.06em;text-transform:uppercase;font-family:'IBM Plex Mono',monospace;font-weight:500;margin-bottom:14px;}
+  footer a{display:block;font-size:0.88rem;color:rgba(255,255,255,0.65);margin-bottom:10px;}
+  footer a:hover{color:#fff;}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,0.12);padding-top:22px;
+    display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;
+    font-size:0.8rem;color:rgba(255,255,255,0.5);
+  }
+  .whatsapp-btn{
+    display:inline-flex;align-items:center;gap:8px;background:#1FAE5C;color:#fff;
+    padding:10px 18px;border-radius:999px;font-size:0.85rem;font-weight:600;
+  }
+  @media (max-width:880px){.footer-grid{grid-template-columns:1fr 1fr;}}
+
+  /* ---------- Chat widget ---------- */
+  .chat-launcher{
+    position:fixed;bottom:24px;right:24px;z-index:60;
+    width:58px;height:58px;border-radius:50%;
+    background:var(--teal);color:#fff;border:none;
+    box-shadow:0 10px 24px -8px rgba(14,42,63,0.4);
+    display:flex;align-items:center;justify-content:center;font-size:1.3rem;
+  }
+  .chat-launcher:hover{background:var(--navy);}
+  .chat-window{
+    position:fixed;bottom:92px;right:24px;z-index:60;
+    width:330px;max-height:440px;
+    background:#fff;border-radius:16px;border:1px solid var(--line);
+    box-shadow:0 24px 48px -16px rgba(14,42,63,0.35);
+    display:none;flex-direction:column;overflow:hidden;
+  }
+  .chat-window.open{display:flex;}
+  .chat-head{
+    background:var(--navy);color:#fff;padding:14px 16px;
+    display:flex;justify-content:space-between;align-items:center;
+  }
+  .chat-head .title{font-size:0.88rem;font-weight:600;}
+  .chat-head .sub{font-size:0.7rem;color:rgba(255,255,255,0.65);}
+  .chat-head button{background:none;border:none;color:#fff;font-size:1rem;}
+  .chat-body{
+    flex:1;padding:14px;overflow-y:auto;display:flex;flex-direction:column;gap:10px;
+    background:#FBF9F5;font-size:0.85rem;min-height:200px;max-height:280px;
+  }
+  .msg{max-width:84%;padding:9px 12px;border-radius:12px;line-height:1.4;}
+  .msg.bot{background:#fff;border:1px solid var(--line);color:var(--navy-soft);align-self:flex-start;}
+  .msg.user{background:var(--teal);color:#fff;align-self:flex-end;}
+  .msg.disclaimer{font-size:0.72rem;color:var(--gray-600);background:none;border:none;padding:0;align-self:center;text-align:center;}
+  .chat-input-row{display:flex;border-top:1px solid var(--line);}
+  .chat-input-row input{
+    flex:1;border:none;padding:12px 14px;font-size:0.85rem;font-family:inherit;outline:none;
+  }
+  .chat-input-row button{
+    background:var(--teal);color:#fff;border:none;padding:0 16px;font-size:0.85rem;font-weight:600;
+  }
+
+  /* generic reveal animation */
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease, transform .6s ease;}
+  .reveal.in{opacity:1;transform:translateY(0);}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-row wrap">
+    <a href="#" class="brand"><span class="mark">SP</span> Dr. Subodh Pokharel</a>
+    <nav class="primary">
+      <a href="#about">About</a>
+      <a href="#books">Books</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#booking">Book Appointment</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="social-row">
+      <a href="#" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+      <a href="#" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
+      <a href="#" target="_blank" rel="noopener" aria-label="YouTube">yt</a>
+      <a href="#" target="_blank" rel="noopener" aria-label="Twitter/X">x</a>
+    </div>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about">About</a>
+    <a href="#books">Books</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#booking">Book Appointment</a>
+    <a href="#contact">Contact</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Senior Sexual Health Specialist · Nepal</span>
+      <h1>Confidential care, <em>clear</em> answers, and a process built on trust.</h1>
+      <p class="lede">Dr. Subodh Pokharel helps patients address sensitive health concerns with discretion, clinical expertise, and patient education that goes beyond the consultation room.</p>
+      <div class="cta-row">
+        <a href="#booking" class="btn btn-primary">Book a Consultation →</a>
+        <button class="btn btn-ghost" id="chatCtaBtn">Chat with our AI Assistant</button>
+      </div>
+    </div>
+    <div class="hero-card reveal" id="heroCard">
+      <div class="portrait">Professional Portrait Placeholder</div>
+      <div class="cap">
+        <h3>Dr. Subodh Pokharel</h3>
+        <span>MD · Sexual Health</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="pulse-divider" aria-hidden="true">
+  <svg viewBox="0 0 600 40" preserveAspectRatio="none">
+    <polyline points="0,20 60,20 80,6 100,34 120,20 600,20 660,20 680,6 700,34 720,20 1200,20"
+      fill="none" stroke="#2D7D78" stroke-width="1.5"/>
+  </svg>
+</div>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="wrap stats-grid">
+    <div class="stat reveal"><div class="num">15+</div><div class="label">Years in clinical practice</div></div>
+    <div class="stat reveal"><div class="num">8,000+</div><div class="label">Patients consulted</div></div>
+    <div class="stat reveal"><div class="num">3</div><div class="label">Published health guides</div></div>
+    <div class="stat reveal"><div class="num">100%</div><div class="label">Confidential by policy</div></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">What I Help With</span>
+      <h2>Care designed around your comfort</h2>
+      <p>Every consultation starts with listening. Choose the path that fits where you are.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="ico">●</div>
+        <h3>Sexual Health Consultations</h3>
+        <p>One-on-one discussion of concerns, symptoms, and treatment options in a judgment-free setting.</p>
+        <a href="#booking" class="link">Book this →</a>
+      </div>
+      <div class="service-card reveal">
+        <div class="ico">◆</div>
+        <h3>Clinical Consultations</h3>
+        <p>In-depth diagnostic review for ongoing or complex conditions requiring closer follow-up.</p>
+        <a href="#booking" class="link">Book this →</a>
+      </div>
+      <div class="service-card reveal">
+        <div class="ico">▦</div>
+        <h3>Published Health Guidance</h3>
+        <p>Books and guides written for patients who want to understand their health before they walk in.</p>
+        <a href="#books" class="link">See books →</a>
+      </div>
+      <div class="service-card reveal">
+        <div class="ico">✦</div>
+        <h3>Patient Education</h3>
+        <p>Plain-language resources so you leave every visit informed, not just treated.</p>
+        <a href="#testimonials" class="link">Read stories →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKS -->
+<section class="section" id="books" style="background:#F4F0E8;">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Published Books</span>
+      <h2>Written for patients, not textbooks</h2>
+      <p>Plain-language guidance you can read before — or instead of — your next visit.</p>
+    </div>
+    <div class="books-row">
+      <div class="book reveal">
+        <div class="cover">Shristi ko Romance</div>
+        <div class="title">Shristi ko Romance</div>
+        <div class="sub">Health & relationships</div>
+      </div>
+      <div class="book reveal">
+        <div class="cover">Sambhog Kala</div>
+        <div class="title">Sambhog Kala</div>
+        <div class="sub">Patient education guide</div>
+      </div>
+      <div class="book reveal">
+        <div class="cover">Younka Kura</div>
+        <div class="title">Younka Kura</div>
+        <div class="sub">Youth health guidance</div>
+      </div>
+    </div>
+    <a href="#" class="see-all">See all books →</a>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section" id="testimonials">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Patient Stories</span>
+      <h2>What patients say, in their own words</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"I was nervous to even make the appointment. Dr. Pokharel made it easy to talk about something I'd been avoiding for years."</p>
+        <div class="who">— Anonymized Patient, Kathmandu</div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Clear explanations, no judgment, and a follow-up plan that actually made sense for my schedule."</p>
+        <div class="who">— Anonymized Patient, Pokhara</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="section" id="booking">
+  <div class="wrap">
+    <div class="booking reveal">
+      <div>
+        <span class="eyebrow">Book Appointment</span>
+        <h2>Ready to talk to Dr. Pokharel?</h2>
+        <p>Appointments are confirmed once payment is received — this protects your reserved time slot and reduces no-shows for other patients.</p>
+        <div class="steps">
+          <div class="step"><span class="dot">1</span> Choose your consultation type and preferred time</div>
+          <div class="step"><span class="dot">2</span> Complete secure payment to confirm your slot</div>
+          <div class="step"><span class="dot">3</span> Receive confirmation with consultation details</div>
+        </div>
+      </div>
+      <div class="booking-form">
+        <div class="field">
+          <label for="fname">Full name</label>
+          <input id="fname" type="text" placeholder="Your name">
+        </div>
+        <div class="field">
+          <label for="ctype">Consultation type</label>
+          <select id="ctype">
+            <option>Sexual Health Inquiry</option>
+            <option>Clinical Consultation</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="cdate">Preferred date</label>
+          <input id="cdate" type="date">
+        </div>
+        <div class="payment-note">
+          🔒 This demo step shows where payment will be required to confirm your appointment. Live payment processing isn't connected yet.
+        </div>
+        <button class="btn btn-primary" type="button" onclick="alert('Demo only: this is where secure payment would run before the appointment is confirmed.')">Continue to Payment →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>Dr. Subodh Pokharel</h4>
+        <p style="font-size:0.85rem;color:rgba(255,255,255,0.6);max-width:240px;">Senior Sexual Health Specialist providing confidential, patient-first care in Nepal.</p>
+        <a href="#" class="whatsapp-btn" style="margin-top:14px;width:fit-content;">💬 WhatsApp</a>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <a href="#about">About</a>
+        <a href="#books">Books</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#booking">Book Appointment</a>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <a href="#">Health Tips</a>
+        <a href="#">FAQ</a>
+        <a href="#">Press Kit</a>
+        <a href="#">Research Papers</a>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="mailto:contact@drsubodhpokharel.com">Email Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Dr. Subodh Pokharel. All rights reserved.</span>
+      <div class="social-row" style="border:none;">
+        <a href="#" target="_blank" rel="noopener" aria-label="Facebook" style="border-color:rgba(255,255,255,0.2);color:#fff;">f</a>
+        <a href="#" target="_blank" rel="noopener" aria-label="Instagram" style="border-color:rgba(255,255,255,0.2);color:#fff;">ig</a>
+        <a href="#" target="_blank" rel="noopener" aria-label="YouTube" style="border-color:rgba(255,255,255,0.2);color:#fff;">yt</a>
+        <a href="#" target="_blank" rel="noopener" aria-label="Twitter/X" style="border-color:rgba(255,255,255,0.2);color:#fff;">x</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- CHAT WIDGET -->
+<button class="chat-launcher" id="chatLauncher" aria-label="Open chat assistant">💬</button>
+<div class="chat-window" id="chatWindow">
+  <div class="chat-head">
+    <div>
+      <div class="title">Practice Assistant</div>
+      <div class="sub">Typically replies in seconds</div>
+    </div>
+    <button id="chatCloseBtn" aria-label="Close chat">✕</button>
+  </div>
+  <div class="chat-body" id="chatBody">
+    <div class="msg bot">Hi! I can help with general questions about services, appointments, and Dr. Pokharel's books.</div>
+    <div class="msg disclaimer">I don't provide medical advice or diagnosis — for clinical concerns, please book a consultation.</div>
+  </div>
+  <div class="chat-input-row">
+    <input type="text" id="chatInput" placeholder="Ask a question...">
+    <button id="chatSendBtn">Send</button>
+  </div>
+</div>
+
+<script>
+  // Mobile menu
+  const hamburgerBtn = document.getElementById('hamburgerBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  hamburgerBtn.addEventListener('click', () => {
+    const isOpen = mobileMenu.classList.toggle('open');
+    hamburgerBtn.setAttribute('aria-expanded', isOpen);
+  });
+  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    mobileMenu.classList.remove('open');
+    hamburgerBtn.setAttribute('aria-expanded', 'false');
+  }));
+
+  // Reveal on scroll
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:0.15});
+  revealEls.forEach(el => io.observe(el));
+
+  // Chat widget
+  const chatLauncher = document.getElementById('chatLauncher');
+  const chatWindow = document.getElementById('chatWindow');
+  const chatCloseBtn = document.getElementById('chatCloseBtn');
+  const chatCtaBtn = document.getElementById('chatCtaBtn');
+  const chatBody = document.getElementById('chatBody');
+  const chatInput = document.getElementById('chatInput');
+  const chatSendBtn = document.getElementById('chatSendBtn');
+
+  function openChat(){ chatWindow.classList.add('open'); chatInput.focus(); }
+  function closeChat(){ chatWindow.classList.remove('open'); }
+
+  chatLauncher.addEventListener('click', () => {
+    chatWindow.classList.contains('open') ? closeChat() : openChat();
+  });
+  chatCtaBtn.addEventListener('click', openChat);
+  chatCloseBtn.addEventListener('click', closeChat);
+
+  const canned = [
+    { match: /price|cost|fee/i, reply: "Consultation fees vary by type. The booking section shows the available consultation types — payment is collected to confirm your slot." },
+    { match: /book|appointment|schedule/i, reply: "You can book directly in the Book Appointment section below — choose a consultation type, pick a date, and confirm with payment." },
+    { match: /book(s)?|read|guide/i, reply: "Dr. Pokharel has published several patient guides, including 'Shristi ko Romance' and 'Younka Kura' — you'll find them in the Books section." },
+    { match: /hour|open|time|location/i, reply: "For exact hours and location, please reach out via WhatsApp or email in the footer — I can't confirm real-time availability yet." },
+  ];
+  function botReply(text){
+    const hit = canned.find(c => c.match.test(text));
+    return hit ? hit.reply : "Thanks for your question! For anything specific to your health, please book a consultation so Dr. Pokharel can advise you directly.";
+  }
+  function sendMessage(){
+    const val = chatInput.value.trim();
+    if(!val) return;
+    const userMsg = document.createElement('div');
+    userMsg.className = 'msg user';
+    userMsg.textContent = val;
+    chatBody.appendChild(userMsg);
+    chatInput.value = '';
+    chatBody.scrollTop = chatBody.scrollHeight;
+    setTimeout(() => {
+      const botMsg = document.createElement('div');
+      botMsg.className = 'msg bot';
+      botMsg.textContent = botReply(val);
+      chatBody.appendChild(botMsg);
+      chatBody.scrollTop = chatBody.scrollHeight;
+    }, 500);
+  }
+  chatSendBtn.addEventListener('click', sendMessage);
+  chatInput.addEventListener('keydown', e => { if(e.key === 'Enter') sendMessage(); });
+</script>
+
+</body>
+</html>
